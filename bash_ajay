@@ -1,1 +1,4 @@
 print("hi its my new git hub reposirty and its use full wrking here" )
+def f():
+  if true:
+    print("hello wolrd")
